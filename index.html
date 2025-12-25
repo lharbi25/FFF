@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Café Tingis | Café Traditionnel Marocain à Tanger depuis 1940</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="Café Tingis - Café traditionnel marocain à Tanger depuis 1940. Savourez un thé à la menthe authentique et des pâtisseries marocaines dans un cadre historique unique de la médina.">
+  <meta name="keywords"
+    content="café tanger, مقهى طنجة, café marocain, thé marocain, pâtisseries marocaines, médina tanger, café historique, traditional moroccan cafe, tangier cafe">
+  <meta name="author" content="Café Tingis" />
+  <meta name="theme-color" content="#d4a574" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Café Tingis | Café Traditionnel Marocain - Tanger depuis 1940">
+  <meta property="og:description"
+    content="Un voyage dans le temps au cœur de la médina de Tanger. Café historique depuis 1940.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tangis.netlify.app">
+  <meta property="og:image" content="/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@CafeTingis" />
+
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="canonical" href="https://cafetingis.ma" />
+
+  <!-- Schema.org Markup -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Café Tingis",
+      "description": "Café traditionnel marocain à Tanger depuis 1940",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Médina de Tanger",
+        "addressLocality": "Tanger",
+        "addressCountry": "MA"
+      },
+      "servesCuisine": "Moroccan",
+      "priceRange": "$$",
+      "foundingDate": "1943",
+      "telephone": "+212539XXXXXX",
+      "url": "https://cafetingis.ma",
+      "menu": "https://cafetingis.ma/#menu"
+    }
+  </script>
+</head>
+
+<body>
+  <div id="root">
+    <!-- Initial Loader -->
+    <div
+      style="position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; background-color: #0d0d0d; z-index: 9999;">
+      <div style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+        <div
+          style="width: 50px; height: 50px; border: 2px solid #333; border-top-color: #d4a574; border-radius: 50%; animation: spin 1s linear infinite;">
+        </div>
+      </div>
+    </div>
+    <style>
+      @keyframes spin {
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      body {
+        margin: 0;
+        background-color: #0d0d0d;
+      }
+    </style>
+  </div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
+</html>
